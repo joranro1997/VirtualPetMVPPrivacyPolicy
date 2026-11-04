@@ -1,6 +1,6 @@
 # RetroPet — Privacy Policy
 
-**Effective date:** 3 November 2026
+**Effective date:** 4 November 2026
 
 This Privacy Policy explains what data the RetroPet mobile app ("RetroPet", "we",
 "us") collects, why, and your choices. By using RetroPet you agree to this policy.
@@ -107,7 +107,8 @@ In our database, two kinds of records are kept after the deletion, with nothing
 that identifies you:
 
 - **Product analytics**: the in-app events the app sent to our backend (such as
-  "game played"), and the day your account was created, are kept under a
+  "game played"), the purchases our server could not verify (the product and
+  why), and the day your account was created, are kept under a
   random identifier that is not linked to you or to any account, so that our
   usage statistics stay accurate. Each event is deleted at most 400 days (about
   13 months) after it was sent, and the creation day 400 days after that day.
