@@ -1,6 +1,6 @@
 # RetroPet — Privacy Policy
 
-**Effective date:** 4 November 2026
+**Effective date:** 20 November 2026
 
 This Privacy Policy explains what data the RetroPet mobile app ("RetroPet", "we",
 "us") collects, why, and your choices. By using RetroPet you agree to this policy.
@@ -66,6 +66,21 @@ recorded who it went to and the distance). If the player accepts, our logs
 record both account IDs, as for any other connection, and our analytics record
 that the connection was made through a nearby search. You can always connect by
 QR code or through your friends list without sharing any location.
+
+## Promo links
+
+Links we share on social networks can go through our server (addresses ending in
+`/go/` and the network's name, such as `/go/tiktok`). Depending on the device
+your browser reports, they take you straight to RetroPet in the App Store
+(iPhone or iPad) or Google Play (Android), or to a page with a link to each
+store that loads nothing from other sites. Our server counts these visits per
+day, network and device type (iPhone or iPad, Android, or other), and the taps
+on that page's links per day, network and store; the store links carry only the
+network's name and our campaign details. It reads your browser's user agent only
+to tell device types apart and to leave out bots, sets no cookies and stores no
+IP address, user agent or other identifier. To limit abuse, it keeps your IP
+address in memory for at most 2 minutes after your last visit; it is not stored
+in our database. The counts identify no one and are kept indefinitely.
 
 ## Where data is processed
 
