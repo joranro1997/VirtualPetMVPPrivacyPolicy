@@ -1,6 +1,6 @@
 # RetroPet — Privacy Policy
 
-**Effective date:** 14 December 2026
+**Effective date:** 16 December 2026
 
 This Privacy Policy explains what data the RetroPet mobile app ("RetroPet", "we",
 "us") collects, why, and your choices. By using RetroPet you agree to this policy.
@@ -18,13 +18,14 @@ We collect only what the app needs to function, plus product analytics and diagn
 |------|----------|-----|----------------|
 | Account | Email address, username, hashed password; if you use social login, the account identifier, email and name provided by Apple, Google or Discord (and your Google profile-photo link or Discord avatar); your app language, time zone and device platform (iOS or Android); when your app last contacted our server, and which app version you use; if you started as a guest, when you made it an account; the devices your account was used on and, if you paid for a gift, whether the store refunded it, to prevent fraud | Create and secure your account, sync your pet across devices, localize notifications, keep your pet's night and the times we send notifications on your local time, count how many players use iOS or Android and how many are active, pause your pet when you have been away for 3 days or more, choose which reminders to send you while you are away (including up to two about your paused pet), and keep what our server sends compatible with your app version | Yes |
 | Profile picture (optional) | A photo you choose from your device (not available to guests) | Shown with your username to other players (for example on your profile, in friends lists, user search and rankings) | Yes |
-| Gameplay | Pet state, life history, scores, collection, achievements, friends/connections, and the items you give friends or receive from them (a friend who receives one sees your username) | Provide the core game and social features, and keep impossible game scores out of records, rankings, the daily challenge and achievements | Yes |
+| Gameplay | Pet state, life history, scores, collection, achievements, friends/connections, the players you block, and the items you give friends or receive from them (a friend who receives one sees your username) | Provide the core game and social features, hide you and the players you block from each other, and keep impossible game scores out of records, rankings, the daily challenge and achievements | Yes |
 | Purchases | In-app purchase / subscription status (via the App Store, Google Play and RevenueCat). When you buy a gift with real money, the purchase record (product, price and store transaction) stays on your account and names the friend who received it; the friend sees your username, never your payment details | Deliver and restore purchases, deliver gifts to your friends, and take back a refunded gift | Yes |
 | Location (optional) | Latitude/longitude when you search for nearby players | Match you with players within ~5 km. Held **in memory only** and never stored: discarded at the latest at the first check (every 60 seconds) that finds nobody near you, and in any case 10 minutes after your search last reached our server; usually sooner, when you cancel the search, leave the Connect screen or disconnect | Yes, while it is held |
 | Product interaction | Events such as game played, pet evolved, screens viewed, with the app version and device platform; on Android, from app version 1.0.15, the Google Play campaign the app was installed from (the network, medium and campaign names in the store link, never a click identifier); from app version 1.0.11, when the app starts, also the device model, its operating system version and the size of the app's window; some events about playing with another player (a connection, a breeding, a visit to their pet or a gift) also include that player's user ID. Firebase may add an identifier for your installation of the app, the device model, OS version and an approximate area derived from your IP address. When you log out (deleting your account logs you out too), the app clears your user ID from Firebase Analytics on your device and resets that identifier, so whoever uses the app next is not linked to you | Understand usage and improve the app (our backend and Firebase Analytics) | Yes |
 | Diagnostics | Crash logs and performance traces (Sentry), from the app and from our server | Find and fix crashes and slowdowns | No. The app's reports carry a random ID for your installation of the app, not your account, and can include a log of recent app activity, such as the addresses of requests the app made, and a report about a failed purchase names the product; when they reach Sentry, account IDs, store transaction numbers, other device identifiers, the approximate area worked out from your IP address and what you type in a friend search are removed or masked. Our server's reports describe the error, or how long a request took, and the endpoint it happened on; they leave out the request's headers, body and query string and your IP address, mask account IDs and most email addresses in error messages, and are not tied to the app's reports |
 | Device push token | APNs/FCM token, Live Activity token | Send reminders and news about your pet and notifications about friends, breeding, achievements, the daily challenge and seasons (if you allow notifications), and Live Activity updates on iOS (on unless you turn them off in Settings) | Yes |
 | Feedback (optional) | What you send with Send feedback: the message, the name and email you enter and any images you attach, plus the app version, device model, OS version and language the app adds | Read and answer your message, and fix what you report | Yes |
+| Reports (optional) | When you report a player: who you report, the reasons you pick, an optional comment of up to 300 characters, and a copy of what you saw (their username, profile picture and pet's name) | Review the report and act on it. The player you report is not told | Yes |
 
 We **do not** sell your data, and we **do not** use it for cross-app or
 cross-site tracking. We do not use advertising identifiers: the app does not
@@ -107,15 +108,21 @@ Each provider processes data under its own privacy terms.
 
 ## Retention and deletion
 
-We keep account and gameplay data, and the feedback messages you send us, for
-as long as your account exists. You can
+We keep account and gameplay data, and the feedback messages and reports you
+send us, for as long as your account exists, except the copy of the reported
+player's profile picture in a report, which we delete when we resolve the
+report, and at the latest 90 days after it was made. You can
 **delete your account at any time** in **Settings → Delete Account**. This
 permanently removes from our backend your account (username, email, password,
-profile picture), your pets, friends and friend requests, connections, breeding
-proposals, daily challenge scores and prizes, and the feedback messages you sent
-us. Records you share with other players (friendships, connections, breeding
-proposals) are deleted for them too, and their own records no longer point to
-your account. An item you gave a friend stays theirs, without your name.
+profile picture), your pets, friends, friend requests and blocks, connections,
+breeding proposals, daily challenge scores and prizes, and the feedback messages
+and reports you sent us. Records you share with other players (friendships,
+connections, breeding proposals) are deleted for them too, and their own records
+no longer point to your account. An item you gave a friend stays theirs, without
+your name. A report that another player made about you stays after you delete
+your account, with only its reasons and comment: it no longer points to your
+account, and the copy of your username, profile picture and pet's name is
+deleted.
 
 In our database, two kinds of records are kept after the deletion, with nothing
 that identifies you:
